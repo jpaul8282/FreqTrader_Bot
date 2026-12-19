@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Freqtrade</string>
+    <string name="connect_title">Connect to Freqtrade</string>
+    <string name="connect_subtitle">Control your live or dry-run Freqtrade Python bot remotely via its official REST API (/api/v1).</string>
+    <string name="nav_desk">Desk</string>
+    <string name="nav_trades">Trades</string>
+    <string name="nav_markets">Pairs</string>
+    <string name="nav_console">Console</string>
+    <string name="cd_hero_banner">Freqtrade algorithmic trading terminal illustration</string>
+    <string name="cd_empty_trades">No open trades radar illustration</string>
+    <string name="cd_refresh">Refresh bot telemetry</string>
+    <string name="cd_disconnect">Switch bot server</string>
+    <string name="cd_force_enter">Force enter trade</string>
+</resources>

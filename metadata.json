@@ -1,0 +1,6 @@
+{
+  "name": "Freqtrade",
+  "description": "Mobile algorithmic trading terminal and remote bot controller for Freqtrade via its REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
